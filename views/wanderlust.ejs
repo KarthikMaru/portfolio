@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wanderlust | Explore Your Next Adventure</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #e63b1f;
+            font-family: Arial, sans-serif;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 70px 10%;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            color: white;
+        }
+
+        /* Small Heading */
+
+        .tag {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: #ffe5d9;
+            margin-bottom: 20px;
+        }
+
+        /* Main Heading */
+
+        .hero h1 {
+            font-size: clamp(3rem, 6vw, 5.5rem);
+            line-height: 1.05;
+            margin-bottom: 25px;
+            font-weight: 800;
+        }
+
+        /* Description */
+
+        .hero p {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            max-width: 750px;
+            color: #ffe9e2;
+            margin-bottom: 35px;
+        }
+
+        /* Technology Section */
+
+        .tech-stack {
+            margin: 30px 0 40px;
+        }
+
+        .tech-stack h3 {
+            font-size: 1.4rem;
+            margin-bottom: 25px;
+            color: white;
+        }
+
+        .tech-category {
+            margin-bottom: 20px;
+        }
+
+        .tech-category h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #ffe5d9;
+            margin-bottom: 10px;
+        }
+
+        /* Technology Tags */
+
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tech-tags span {
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            transition: all 0.3s ease;
+            cursor: default;
+        }
+
+        .tech-tags span:hover {
+            background: white;
+            color: #e63b1f;
+            transform: translateY(-3px);
+        }
+
+        /* Buttons */
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 35px;
+        }
+
+        .btn {
+            padding: 14px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #e63b1f;
+        }
+
+        .btn-primary:hover {
+            background: #ffe5d9;
+            color: #e63b1f;
+            transform: translateY(-3px);
+        }
+
+        .btn-secondary {
+            border: 2px solid white;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: #e63b1f;
+            transform: translateY(-3px);
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 768px) {
+
+            .hero {
+                padding: 50px 7%;
+                align-items: flex-start;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .tech-tags span {
+                font-size: 0.8rem;
+                padding: 7px 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="hero">
+
+        <div class="hero-content">
+
+            <!-- Small Tagline -->
+
+            <span class="tag">
+                EXPLORE • DISCOVER • EXPERIENCE
+            </span>
+
+
+            <!-- Main Heading -->
+
+            <h1>
+                Discover Your Next Adventure with Wanderlust
+            </h1>
+
+
+            <!-- Project Description -->
+
+            <p>
+                Wanderlust is a full-stack property listing platform that
+                enables users to explore, create, edit, and manage travel
+                accommodations. Built using MVC architecture, the platform
+                features secure authentication, session management, server-side
+                validation, image uploads, cloud storage, and interactive
+                location-based mapping to deliver a complete travel listing
+                experience.
+            </p>
+
+
+            <!-- Technologies Used -->
+
+            <section class="tech-stack">
+
+                <h3>Technologies Used</h3>
+
+
+                <!-- Frontend -->
+
+                <div class="tech-category">
+
+                    <h4>Frontend</h4>
+
+                    <div class="tech-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>Bootstrap</span>
+                        <span>EJS</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Backend -->
+
+                <div class="tech-category">
+
+                    <h4>Backend & Architecture</h4>
+
+                    <div class="tech-tags">
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>RESTful APIs</span>
+                        <span>MVC Architecture</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Database -->
+
+                <div class="tech-category">
+
+                    <h4>Database</h4>
+
+                    <div class="tech-tags">
+                        <span>MongoDB</span>
+                        <span>Mongoose</span>
+                        <span>MongoDB Atlas</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Authentication -->
+
+                <div class="tech-category">
+
+                    <h4>Authentication & Validation</h4>
+
+                    <div class="tech-tags">
+                        <span>Passport.js</span>
+                        <span>Sessions</span>
+                        <span>Joi Validation</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Cloud & Location -->
+
+                <div class="tech-category">
+
+                    <h4>Cloud, Images & Location</h4>
+
+                    <div class="tech-tags">
+                        <span>Cloudinary</span>
+                        <span>Multer</span>
+                        <span>Mapbox</span>
+                        <span>Geocoding</span>
+                    </div>
+
+                </div>
+
+                <div class="tech-category">
+
+    <h4>Deployment & Version Control</h4>
+
+    <div class="tech-tags">
+        <span>Render</span>
+        <span>Git</span>
+        <span>GitHub</span>
+    </div>
+
+</div>
+
+            </section>
+
+
+            <!-- Buttons -->
+
+            <div class="hero-buttons">
+
+                <a href="https://wandarlustt.onrender.com/listings" class="btn btn-primary">
+                    Explore Wanderlust
+                </a>
+
+                <a
+                    href="https://github.com/KarthikMaru/wanderlustt"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary"
+                >
+                    View Source Code
+                </a>
+
+               
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

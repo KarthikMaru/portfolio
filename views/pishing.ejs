@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PhishGuard | Phishing URL Detection</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #438961;
+            font-family: Arial, sans-serif;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 70px 10%;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            color: white;
+        }
+
+        /* Small Heading */
+
+        .tag {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: #ffe5d9;
+            margin-bottom: 20px;
+        }
+
+        /* Main Heading */
+
+        .hero h1 {
+            font-size: clamp(3rem, 6vw, 5.5rem);
+            line-height: 1.05;
+            margin-bottom: 25px;
+            font-weight: 800;
+        }
+
+        /* Description */
+
+        .hero p {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            max-width: 750px;
+            color: #ffe9e2;
+            margin-bottom: 35px;
+        }
+
+        /* Technology Section */
+
+        .tech-stack {
+            margin: 30px 0 40px;
+        }
+
+        .tech-stack h3 {
+            font-size: 1.4rem;
+            margin-bottom: 25px;
+            color: white;
+        }
+
+        .tech-category {
+            margin-bottom: 20px;
+        }
+
+        .tech-category h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #ffe5d9;
+            margin-bottom: 10px;
+        }
+
+        /* Technology Tags */
+
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tech-tags span {
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            transition: all 0.3s ease;
+            cursor: default;
+        }
+
+        .tech-tags span:hover {
+            background: white;
+            color: #438961;
+            transform: translateY(-3px);
+        }
+
+        /* Buttons */
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 35px;
+        }
+
+        .btn {
+            padding: 14px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #438961;
+        }
+
+        .btn-primary:hover {
+            background: #ffe5d9;
+            color: #438961;
+            transform: translateY(-3px);
+        }
+
+        .btn-secondary {
+            border: 2px solid white;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: #438961;
+            transform: translateY(-3px);
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 768px) {
+
+            .hero {
+                padding: 50px 7%;
+                align-items: flex-start;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .tech-tags span {
+                font-size: 0.8rem;
+                padding: 7px 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="hero">
+
+        <div class="hero-content">
+
+            <!-- Small Tagline -->
+
+            <span class="tag">
+                DETECT • ANALYZE • PROTECT
+            </span>
+
+
+            <!-- Main Heading -->
+
+            <h1>
+                Protect Yourself from Phishing with PhishGuard
+            </h1>
+
+
+            <!-- Project Description -->
+
+            <p>
+                PhishGuard is a privacy-first, browser-based phishing URL
+                detection tool designed to identify suspicious and deceptive
+                websites in real time. The application analyzes URLs using
+                client-side security heuristics to detect domain spoofing,
+                Punycode attacks, URL shorteners, suspicious URL structures,
+                and credential-harvesting patterns without sending user URLs
+                to an external server.
+            </p>
+
+
+            <!-- Technologies Used -->
+
+            <section class="tech-stack">
+
+                <h3>Technologies Used</h3>
+
+
+                <!-- Frontend -->
+
+                <div class="tech-category">
+
+                    <h4>Frontend</h4>
+
+                    <div class="tech-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Responsive Design</span>
+                        <span>DOM Manipulation</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Security -->
+
+                <div class="tech-category">
+
+                    <h4>Security & Detection</h4>
+
+                    <div class="tech-tags">
+                        <span>URL Analysis</span>
+                        <span>Phishing Detection</span>
+                        <span>Domain Analysis</span>
+                        <span>Punycode Detection</span>
+                        <span>Risk Scoring</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Detection Features -->
+
+                <div class="tech-category">
+
+                    <h4>Detection Features</h4>
+
+                    <div class="tech-tags">
+                        <span>URL Parsing</span>
+                        <span>Input Validation</span>
+                        <span>Protocol Analysis</span>
+                        <span>Hostname Analysis</span>
+                        <span>Suspicious Patterns</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Development -->
+
+                <div class="tech-category">
+
+                    <h4>Development & Deployment</h4>
+
+                    <div class="tech-tags">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>GitHub Pages</span>
+                        <span>Responsive Web Design</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Buttons -->
+
+            <div class="hero-buttons">
+
+                <a
+                    href="https://karthikmaru.github.io/PishigDetector/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary"
+                >
+                    Try PhishGuard
+                </a>
+
+                <a
+                    href="https://github.com/KarthikMaru/PishigDetector"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary"
+                >
+                    View Source Code
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
