@@ -36,8 +36,12 @@ app.get("/", (req, res) => {
     res.render("index");
 });
 
-app.get('/wanderlust', (req, res) => {
-    res.render('wanderlust');
+app.get('/stocksense', (req, res) => {
+    res.render('stocksense');
+});
+
+app.get('/insightai', (req, res) => {
+    res.render('insightai');
 });
 
 app.get('/pishing', (req, res) => {

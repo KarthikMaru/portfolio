@@ -64,7 +64,7 @@ const formMessage =
     document.querySelector("#form-message");
 
 
-contactForm.addEventListener("submit", async (event) => {
+if (contactForm) contactForm.addEventListener("submit", async (event) => {
 
     event.preventDefault();
 
